@@ -1,0 +1,2 @@
+# One root domain per line. Copy from the program's in-scope list ONLY.
+example.com
